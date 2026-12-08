@@ -2673,6 +2673,17 @@ __metadata:
   languageName: node
   linkType: hard
 
+"eslint-config-prettier@npm:^10.2.0":
+  version: 10.2.0
+  resolution: "eslint-config-prettier@npm:10.2.0"
+  peerDependencies:
+    eslint: ">=7.0.0"
+  bin:
+    eslint-config-prettier: bin/cli.js
+  checksum: 78c99ef104b88095c6830db46df4a90105f0292421a1212812ca110bfeb885d47d81fe5ccfbf7ebd7e4cecc116fc5387710b0c2f2a51acbcf64ed353940e054e
+  languageName: node
+  linkType: hard
+
 "eslint-config-prettier@npm:^9.1.0":
   version: 9.1.0
   resolution: "eslint-config-prettier@npm:9.1.0"
@@ -4922,7 +4933,7 @@ __metadata:
     "@typescript-eslint/parser": ^7.18.0
     "@vitest/coverage-v8": ^2.0.5
     eslint: ^8.57.0
-    eslint-config-prettier: ^9.1.0
+    eslint-config-prettier: ^10.2.0
     eslint-plugin-prettier: ^5.2.1
     husky: ^9.1.4
     lint-staged: ^15.2.9
